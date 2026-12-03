@@ -1,0 +1,29 @@
+# ID|Destination|Title|Category|Content|Tags
+
+TR001|Hyderabad|Group trip planning|Planning|For group trips, organise activities by nearby areas and consider travel time between activities. Confirm current venue details before finalising the itinerary.|group planning itinerary schedule
+
+TR002|Hyderabad|Food planning|Food|Collect dietary preferences from group members before selecting restaurants. Verify current menus, prices and operating hours independently.|food restaurants dining preferences
+
+TR003|Hyderabad|Transport planning|Transport|Compare available transport options for the group and agree on meeting points and departure arrangements before travelling.|transport group journey meeting
+
+TR004|Tirupati|Temple trip planning|Planning|For a temple visit, plan the journey, accommodation and local transport in advance. Check official sources for current procedures and timings.|temple pilgrimage planning travel
+
+TR005|Tirupati|Group travel coordination|Planning|Agree on a meeting point, travel arrangements and a shared schedule before the group starts its journey.|group transport coordination schedule
+
+TR006|Bengaluru|City itinerary planning|Planning|Group city activities by neighbourhood to reduce unnecessary travel. Leave flexible time between planned activities.|city itinerary neighbourhood travel
+
+TR007|Chennai|Coastal trip planning|Activities|For coastal outings, check local weather and safety guidance before finalising outdoor activities.|coast beach weather outdoor activities
+
+TR008|General|Budget planning|Budget|Set an overall group budget, record expenses and identify who paid each expense. Divide shared costs fairly among participating members.|budget expenses splitting money
+
+TR009|General|Group decision making|Collaboration|Use group polls to compare destination choices, activities and accommodation preferences before confirming plans.|poll voting collaboration decisions
+
+TR010|General|Itinerary organisation|Planning|Arrange activities in chronological order, avoid overlapping schedules and leave enough time for transportation and breaks.|itinerary scheduling conflicts activities
+
+TR011|General|Collaborative trip rooms|Collaboration|Use a shared trip room to manage members, invitations, itinerary activities, discussions and group decisions in one place.|rooms members invitations collaboration
+
+TR012|General|Group expense tracking|Budget|Record shared expenses with the payer, expense category and individual member shares to make group spending transparent.|expenses payments shares tracking
+
+TR013|General|Travel preparation|Planning|Before departure, confirm travel arrangements, accommodation details, important documents and the group's agreed itinerary.|preparation documents accommodation journey
+
+TR014|General|Schedule management|Planning|Allow reasonable gaps between activities and account for transportation time to reduce scheduling conflicts.|schedule time activities transport
