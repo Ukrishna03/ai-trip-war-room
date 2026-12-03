@@ -83,7 +83,7 @@ For AI features, the application uses a locally running Ollama model. A prepared
 
 Make sure the following are installed:
 
-- Java 17 or compatible JDK
+- Java 17 or a compatible JDK
 - PostgreSQL
 - Maven
 - Ollama
@@ -93,18 +93,21 @@ Make sure the following are installed:
 
 Create a PostgreSQL database named:
 
-`trip_war_room`
+```sql
+CREATE DATABASE trip_war_room;
+```
 
 Update the database connection details in:
 
 `src/main/resources/application.properties`
 
-Set the required environment variables:
+Configure the following environment variables before running the application:
 
-- `TRIP_JWT_SECRET`
-- `TRIP_ALLOWED_ORIGINS`
+- `DB_PASSWORD` - PostgreSQL database password
+- `TRIP_JWT_SECRET` - Secret used for JWT signing (at least 32 characters)
+- `TRIP_ALLOWED_ORIGINS` - Allowed frontend origin for WebSocket connections
 
-Do not store actual passwords or secret keys in the source code.
+Do not store actual passwords, secret keys or credentials in the source code.
 
 ### AI Model Setup
 
@@ -116,7 +119,7 @@ ollama pull qwen2.5:3b
 
 Make sure Ollama is running before using the AI features.
 
-### Run the Application
+## Run the Application
 
 Clone the repository and open the project in Eclipse or another Java IDE.
 
@@ -138,7 +141,9 @@ The application starts at:
 
 ## Testing
 
-Automated tests are available in `src/test/java`.
+Automated tests are available in:
+
+`src/test/java`
 
 The latest recorded Maven test execution completed with:
 
@@ -179,4 +184,4 @@ Some improvements I would like to work on next:
 
 AI Trip War Room is an independent backend development project created to practise and demonstrate Java backend development, database design, API development, security and AI integration.
 
-**Built with Java, Spring Boot and PostgreSQL.**
+Built with Java, Spring Boot and PostgreSQL.
